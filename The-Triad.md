@@ -74,7 +74,7 @@ Foo(var variable)
 
 Update()
 {
-    //called every frame and will receive changes regardless of broadcasts
+    //will read changes regardless of broadcasts
     var val = reference.Value
 }
 ```
