@@ -5,7 +5,7 @@ The 3 main tools that are used in SharedValues are:
 - `ScriptableObjectInstancer` (Component)
 
 
-The `SharedValueReference` provides flexibility in what type of value you can use. It it the recommended option to use in `Monobehaviours`.
+The `SharedValueReference` provides flexibility in what type of value you can use. It it the recommended option to use in `MonoBehaviours`.
 It is possible to use in `ScriptableObjects` but instancing can get complicated. (More Info Coming Soon)
 
 The `SharedValue` is a project wide scene independent variable stored in a `ScriptableObject`
@@ -35,7 +35,7 @@ Because of the way unity works you may not be able to set `SharedValue<GenericTy
 (More on Creating custom shared values Coming Soon)
 
 ```CSharp
-public class Health : Monobehaviour
+public class Foo : MonoBehaviour
 {
     //These two lines produce the same result
     [SerializeField] SharedValueReference<float> reference;
