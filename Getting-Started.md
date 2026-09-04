@@ -78,7 +78,3 @@ Update()
     var val = reference.Value
 }
 ```
-
-<img width="434" height="165" alt="image" src="https://github.com/user-attachments/assets/92db86aa-4c39-482e-8402-ae780fd826c9" />
-
-<img width="457" height="154" alt="image" src="https://github.com/user-attachments/assets/8e389f53-1499-464c-8fbb-152fe9608f65" />
