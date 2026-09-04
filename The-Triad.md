@@ -1,4 +1,4 @@
-## The Triad
+# The Triad
 The 3 main tools that are used in SharedValues are:
 - `SharedValue` (ScriptableObject)
 - `SharedValueReference` (Serializable Class)
