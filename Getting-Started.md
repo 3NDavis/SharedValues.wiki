@@ -28,7 +28,7 @@ To reference a `SharedValue` or a `SharedValueReference` add them a private seri
 
 You can either use the generic after `SharedValueReference<T>` although its recommended to use the shorthand class names to prevent accidentally referencing a `SharedValue` that can't be used.
 The provided set of SharedValues are 
-`bool`, `int`, `float`, `Vector2`, `Vector3`, `Color`, `Quaternion`, and `Curve`
+`bool`, `int`, `float`, `Vector2`, `Vector3`, `Color`, `Quaternion`, and `Curve` (`strings` to come)
 with the shorthand class names being `Shared*Var*Reference`
 
 Because of the way unity works you may not be able to set `SharedValue<GenericType>` because `ScriptableObjects` can't be created from a generic class.
