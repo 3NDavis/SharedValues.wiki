@@ -1,7 +1,7 @@
 Welcome to the SharedValues wiki!
 
 Getting Started
-- [text](url)
+- [The Triad](https://github.com/3NDavis/SharedValues/wiki/The-Triad#the-triad)
 - Components
 - Health Example
 
