@@ -1,11 +1,31 @@
 Welcome to the SharedValues wiki!
 
-Shared Values
+Getting Started
+> The Triad
+> Components
+> Health Example
 
-Events
+Shared Events
+> Using Shared Events Vs Shared Values
+> The Triad
+> Components
+> Scene Load Example
 
 Averages
+> Components
+> Paralax Example
 
-Upgradable
+Upgradable (WIP)
+> Components
+> Difficulty Mode Example
 
 Networked
+> Getting Started
+> Host Only Toggle Example
+
+Technical (Docs Coming Soon)
+> Shared Values
+> Events
+> Averages
+> Upgradable
+> Networked
