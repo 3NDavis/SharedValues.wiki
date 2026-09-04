@@ -2,8 +2,8 @@ Welcome to the SharedValues wiki!
 
 Getting Started
 - [The Triad](https://github.com/3NDavis/SharedValues/wiki/The-Triad#the-triad)
-- Components
-- Health Example
+- [Components](https://github.com/3NDavis/SharedValues/wiki/Components)
+- [Health UI Example](https://github.com/3NDavis/SharedValues/wiki/Health-UI-Example)
 
 Shared Events
 - Using Shared Events Vs Shared Values
