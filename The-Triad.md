@@ -20,7 +20,7 @@ The `ScriptableObjectInstancer` limits the range of the `SharedValue` to within 
 A `SharedValueReference` can do everything a `SharedValue` can do (With 1 exception), so they are the recommended reference type to use.
  - A `SharedValueReference` is difficult to use inside of `ScriptableObjects` if you are using the `InstancedValue`
 
-## Using The Triad
+# Using The Triad
 ### Referencing
 To reference a `SharedValue` or a `SharedValueReference` add them a private serialized field to your class
 - `[SerializeField] private SharedValueReference<T>`
@@ -43,7 +43,7 @@ public class Health : Monobehaviour
 }
 ```
 
-### Setting The Value
+## Setting The Value
 There are 3 ways to set a value in `SharedValues` (Works regardless of what kind of reference you are using)
 - `reference.Value = newValue`
 - `reference.SetValueWithoutNotify(newValue)`
@@ -55,7 +55,7 @@ There are 3 ways to set a value in `SharedValues` (Works regardless of what kind
 
 `reference.SetValueWithBroadcastIfChange(newValue)`will set the value and broadcast if the `currentValue` != `newValue` 
 
-### Reading The Value
+## Reading The Value
 There are 2 ways of "reading" a value
 - Subscription
 - `reference.Value`
